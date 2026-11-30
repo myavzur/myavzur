@@ -10,4 +10,4 @@
 
 | Core | System | Database | Api |
 |------|--------|----------|-----|
-| [![Core](https://skillicons.dev/icons?i=php,express,nodejs,nestjs,docker&perline=2)](https://skillicons.dev)    | [![System](https://skillicons.dev/icons?i=linux,raspberrypi,debian,ubuntu,windows&perline=2)](https://skillicons.dev) | [![Database](https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,firebase,supabase&perline=2)](https://skillicons.dev) | [![Api](https://skillicons.dev/icons?i=nginx,graphql,rabbitmq&perline=1)](https://skillicons.dev) |
+| [![Core](https://skillicons.dev/icons?i=php,express,nodejs,nestjs,docker,aws&perline=2)](https://skillicons.dev)    | [![System](https://skillicons.dev/icons?i=linux,raspberrypi,debian,ubuntu,windows&perline=2)](https://skillicons.dev) | [![Database](https://skillicons.dev/icons?i=postgres,mysql,redis,mongodb,firebase,supabase&perline=2)](https://skillicons.dev) | [![Api](https://skillicons.dev/icons?i=nginx,graphql,rabbitmq&perline=1)](https://skillicons.dev) |

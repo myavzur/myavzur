@@ -2,7 +2,7 @@
 
 <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/1f3a3/512.gif" alt="🎣" width="20px" height="20px"> Getting things done **since 2019**
 
-<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" alt="⚡" width="20px" height="20px"> **What awaits you at the end matters far less than the path you took to get there.**
+<img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" alt="⚡" width="20px" height="20px"> **What awaits you at the end matters far less than the path you took to get there**
 
 | Core | Framework | Style | Bund |
 |------|------------|-------|--------|
